@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>HK Bibliothécaire</title>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">Biblioth</h1>
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#gratuits" class="nav-link">Livres Gratuits</a></li>
+                <li><a href="#payants" class="nav-link">Livres Payants</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page d'Accueil -->
+    <section id="accueil" class="section active">
+        <div class="hero">
+            <h1>Bienvenue à la Bibliothèque Moderne</h1>
+            <p>Découvrez notre vaste collection de livres gratuits et premium</p>
+            <div class="hero-buttons">
+                <a href="#gratuits" class="btn btn-primary">Livres Gratuits</a>
+                <a href="#payants" class="btn btn-secondary">Livres Payants</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Livres Gratuits -->
+    <section id="gratuits" class="section">
+        <div class="container">
+            <h2>Livres Gratuits</h2>
+            <div class="books-grid" id="free-books-grid">
+                <!-- Les livres gratuits seront ajoutés dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Livres Payants -->
+    <section id="payants" class="section">
+        <div class="container">
+            <h2>Livres Payants</h2>
+            <div class="books-grid" id="paid-books-grid">
+                <!-- Les livres payants seront ajoutés dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact</h2>
+            <div class="contact-info">
+                <p>Pour obtenir les mots de passe des livres payants :</p>
+                <p>📧 Email: <a href="mailto:henrysamjeff288@gmail.com">henrysamjeff288@gmail.com</a></p>
+                <p>📞 Téléphone: <a href="tel:35623943">35623943</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal pour les livres payants -->
+    <div id="password-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Accéder au livre</h3>
+            <p id="book-title-modal"></p>
+            <input type="password" id="password-input" placeholder="Entrez le mot de passe">
+            <button id="submit-password" class="btn btn-primary">Valider</button>
+            <p id="error-message" class="error-message"></p>
+            <div class="contact-info-modal">
+                <p>Pour obtenir le mot de passe, contactez :</p>
+                <p>📧 henrysamjeff288@gmail.com</p>
+                <p>📞 35623943</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lecteur de PDF -->
+    <div id="pdf-viewer" class="modal">
+        <div class="modal-content pdf-viewer-content">
+            <span class="close close-pdf">&times;</span>
+            <h3 id="pdf-title"></h3>
+            <div class="pdf-container">
+                <iframe id="pdf-frame" width="100%" height="600px"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
